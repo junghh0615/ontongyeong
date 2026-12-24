@@ -326,10 +326,10 @@ footer b{color:#fff}
 <section id="include">
   <div class="wrap">
     <span class="eyebrow">Package</span>
-    <h2 class="sec">패키지에 모두 들어 있어요</h2>
-    <p class="lead">한국의 몰디브 드레피인에서 하룻밤, 바로 옆 어담화로와 휘바 사우나, 빙수당까지 한 번에 이용합니다.</p>
+    <h2 class="sec">온통영 패키지 구성</h2>
+    <p class="lead">한국의 몰디브 드레피인에서 하룻밤 묵고, 같은 단지 안 어담화로·휘바 사우나·빙수당까지 추가 요금 없이 한 번에 이용해요.</p>
     <div class="inc-grid">
-      <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-stay.jpg)"><span class="no">숙박</span></div><div class="tx"><div class="k">드레피인풀빌라</div><div class="v">객실 1박</div><div class="s">25평 복층 풀빌라</div></div></div>
+      <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-stay.jpg)"><span class="no">숙박</span></div><div class="tx"><div class="k">드레피인풀빌라</div><div class="v">객실 1박</div><div class="s">25평 풀빌라 객실</div></div></div>
       <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-bath.jpg)"><span class="no">노천탕</span></div><div class="tx"><div class="k">객실 전용</div><div class="v">객실 내 노천탕 1회</div><div class="s">프라이빗 개별 온수풀</div></div></div>
       <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-sauna.jpg)"><span class="no">사우나</span></div><div class="tx"><div class="k">휘바</div><div class="v">핀란드 사우나 1회</div><div class="s">장작으로 데우는 화목 사우나</div></div></div>
       <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-tea.jpg)"><span class="no">웰컴티</span></div><div class="tx"><div class="k">빙수당</div><div class="v">음료 1잔</div><div class="s">1인 1잔, 원하는 음료</div></div></div>
@@ -386,7 +386,7 @@ footer b{color:#fff}
   <div class="wrap">
     <span class="eyebrow">Rooms</span>
     <h2 class="sec">객실 안내</h2>
-    <p class="lead">모든 객실은 복층형 풀빌라로 개별 온수풀(노천탕)과 개인 테라스 바비큐가 있어요.</p>
+    <p class="lead">모든 객실에 개별 온수풀(노천탕)과 개인 테라스 바비큐가 있어요. 침실은 거실보다 한 단 높게 나뉘어 있어요.</p>
     <div class="room-grid" id="roomGrid"></div>
     <div class="naver reveal">
       <div class="sl">객실 사진 · 자세히 보기</div>
@@ -598,9 +598,9 @@ document.getElementById('mList').innerHTML = mcol('wd','일 ~ 금요일 입실 �
 
 /* 객실 카드 */
 const ROOM_INFO = {
-  std:  ['기준 2명 / 최대 6명','25평 복층형 · 슈퍼퀸 침대','프라이빗 개별 온수풀(노천탕) · 개인 테라스 바비큐'],
-  twin: ['기준 2명 / 최대 6명','25평 복층형 · 트윈베드 구성','프라이빗 개별 온수풀(노천탕) · 개인 테라스 바비큐'],
-  vip:  ['기준 2명 / 최대 6명','25평 복층형 · 뷰가 가장 좋은 객실','프라이빗 개별 온수풀(노천탕) · 개인 테라스 바비큐'],
+  std:  ['기준 2명 / 최대 6명','25평 · 단 높인 침실 · 슈퍼퀸 침대','프라이빗 개별 온수풀(노천탕) · 개인 테라스 바비큐'],
+  twin: ['기준 2명 / 최대 6명','25평 · 단 높인 침실 · 트윈베드 구성','프라이빗 개별 온수풀(노천탕) · 개인 테라스 바비큐'],
+  vip:  ['기준 2명 / 최대 6명','25평 · 단 높인 침실 · 뷰가 가장 좋은 객실','프라이빗 개별 온수풀(노천탕) · 개인 테라스 바비큐'],
   group:['기준 2명 / 최대 8명','라운지동 2층 단체 객실','프라이빗 개별 온수풀(노천탕) · 개인 테라스 바비큐']
 };
 const WARN = {std:'106동은 객실 사진과 달리 월풀욕조가 없어요.', group:'201동은 수영장과 연결되지 않은 객실이에요.'};
