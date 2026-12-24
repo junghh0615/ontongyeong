@@ -257,6 +257,26 @@ footer b{color:#fff}
 .gal img.span2{grid-column:span 2}
 .guide:empty{display:none}
 @media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}}
+.mtime{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 26px}
+.mtime h3{font-size:22px;margin:0 0 16px;color:var(--navy)}
+.mtime h3 small{font-size:15px;color:var(--sub);font-weight:600;margin-left:8px}
+.mt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mt-grid div{background:var(--sea);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.mt-grid span{font-weight:800;color:var(--teal);font-size:16px}
+.mt-grid b{font-size:26px;color:var(--navy);letter-spacing:-.5px}
+.mt-grid em{font-style:normal;font-size:15px;color:var(--sub)}
+.mtime p{margin:14px 0 0;font-size:16px;color:var(--sub)}
+@media(max-width:640px){.mt-grid{grid-template-columns:1fr}.mtime h3 small{display:block;margin:4px 0 0}}
+.faq{margin-top:28px;display:grid;gap:12px}
+.qa{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.qa summary{list-style:none;cursor:pointer;padding:20px 52px 20px 22px;font-size:19px;font-weight:800;color:var(--ink);position:relative;display:flex;gap:12px;align-items:flex-start;line-height:1.45}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:'+';position:absolute;right:22px;top:16px;font-size:28px;font-weight:400;color:var(--teal)}
+.qa[open] summary::after{content:'−'}
+.qa .q{flex:none;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-size:15px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.qa .a{padding:0 22px 22px 62px;font-size:17.5px;line-height:1.75;color:#33424d}
+.qa .a b{color:var(--navy)}
+@media(max-width:640px){.qa summary{font-size:17.5px;padding:18px 46px 18px 16px}.qa .a{padding:0 16px 18px 16px;font-size:16.5px}}
 </style>
 </head>
 <body>
@@ -271,6 +291,7 @@ footer b{color:#fff}
       <a href="#gallery">갤러리</a>
       <a href="#price">요금</a>
       <a href="#calendar">예약현황</a>
+      <a href="#faq">FAQ</a>
       <a class="btn-sm" href="#calc">요금 계산 · 예약</a>
     </nav>
   </div>
@@ -303,7 +324,7 @@ footer b{color:#fff}
     <div class="inc-grid">
       <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-stay.jpg)"><span class="no">숙박</span></div><div class="tx"><div class="k">드레피인풀빌라</div><div class="v">객실 1박</div><div class="s">25평 복층 풀빌라</div></div></div>
       <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-bath.jpg)"><span class="no">노천탕</span></div><div class="tx"><div class="k">객실 전용</div><div class="v">객실 내 노천탕 1회</div><div class="s">프라이빗 개별 온수풀</div></div></div>
-      <div class="inc reveal"><div class="ph" style="background-image:url(https://nstayimg5.speedgabia.com/deure/main/mv_13.jpg)"><span class="no">사우나</span></div><div class="tx"><div class="k">휘바</div><div class="v">핀란드 사우나 1회</div><div class="s">장작으로 데우는 화목 사우나</div></div></div>
+      <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-sauna.jpg)"><span class="no">사우나</span></div><div class="tx"><div class="k">휘바</div><div class="v">핀란드 사우나 1회</div><div class="s">장작으로 데우는 화목 사우나</div></div></div>
       <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-tea.jpg)"><span class="no">웰컴티</span></div><div class="tx"><div class="k">빙수당</div><div class="v">음료 1잔</div><div class="s">1인 1잔, 원하는 음료</div></div></div>
     </div>
     <div class="time-bar reveal"><b>이용 시간</b><span>입실 오후 3시 · 퇴실 오전 11시</span></div>
@@ -340,6 +361,15 @@ footer b{color:#fff}
           <div class="note">화요일 정기휴무로 월요일 입실 시에는 조식이 제공되지 않아요.</div>
         </div>
       </article>
+    </div>
+    <div class="mtime">
+      <h3>온통영 패키지 식사 시간 <small>모든 식사는 어담화로에서 제공돼요</small></h3>
+      <div class="mt-grid">
+        <div><span>중식</span><b>11:00 ~ 14:30</b><em>입실 전 또는 퇴실일 점심</em></div>
+        <div><span>석식</span><b>17:00 ~ 19:00</b><em>주류는 현장에서 별도 주문</em></div>
+        <div><span>조식</span><b>09:00 ~ 10:30</b><em>다음 날 아침</em></div>
+      </div>
+      <p>브레이크 타임 15:00 ~ 17:00 · 식사 시간이 지나면 해당 식사가 어려우니 시간에 맞춰 방문해 주세요.</p>
     </div>
   </div>
 </section>
@@ -411,7 +441,7 @@ footer b{color:#fff}
     </div>
 
     <div class="addroom">
-      <div class="ar"><span class="no">201동</span><div class="nm">단체룸 · 최대 8인</div><div class="ad">+100,000원</div><div class="small" style="margin:0">객실당 추가</div></div>
+      <div class="ar"><span class="no">201동</span><div class="nm">단체룸 · 최대 8인</div><div class="ad">+100,000원</div><div class="small" style="margin:0">객실당 추가 · 7~8인은 6인 1인 요금 적용</div></div>
       <div class="ar"><span class="no">102동 · 108동</span><div class="nm">트윈베드룸</div><div class="ad">+50,000원</div><div class="small" style="margin:0">객실당 추가</div></div>
       <div class="ar"><span class="no">105동</span><div class="nm">VIP 뷰룸</div><div class="ad">+50,000원</div><div class="small" style="margin:0">객실당 추가</div></div>
     </div>
@@ -458,6 +488,7 @@ footer b{color:#fff}
         <div class="acts">
           <a class="btn btn-primary" id="bookBtn" href="https://booking.ddnayo.com/booking-calendar-status?accommodationId=10644" target="_blank" rel="noopener">실시간 예약 바로가기</a>
         </div>
+        <p class="tel-note" id="bookNote"></p>
         <p class="tel-note">위 안내대로 떠나요 실시간 예약에서 바로 예약·결제하시면 예약이 확정돼요.</p>
       </aside>
     </div>
@@ -477,7 +508,17 @@ footer b{color:#fff}
     <div class="cal-acts">
       <a class="btn btn-navy" href="https://booking.ddnayo.com/booking-calendar-status?accommodationId=10644" target="_blank" rel="noopener">새 창에서 예약현황 크게 보기</a>
     </div>
-    <div class="callout"><b>패키지 예약 방법</b> — ① 날짜와 객실 선택 ② 실제 인원 그대로 입력 ③ 부가서비스에서 입실 요일과 인원에 맞는 <b>"온통영 ○인 패키지"</b> 선택 (아동은 "아동 추가"를 인원수만큼). 위 요금 계산기에서 고를 상품명을 미리 확인할 수 있어요.</div>
+    <div class="callout"><b>패키지 예약 방법</b> — ① 날짜와 객실 선택 ② 실제 인원 그대로 입력 ③ 부가서비스에서 입실 요일과 인원에 맞는 <b>"온통영 ○인 패키지"</b> 선택 (아동은 "공통 패키지 아동 36개월~초등학생까지"를 인원수만큼). 위 요금 계산기에서 고를 상품명을 미리 확인할 수 있어요.</div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <span class="eyebrow">FAQ</span>
+    <h2 class="sec">자주 묻는 질문</h2>
+    <p class="lead">예약 전에 많이 물어보시는 내용을 모았어요. 질문을 누르면 답변이 열려요.</p>
+    <div class="faq"><details class="qa" open><summary><span class="q">Q</span>입실이 오후 3시인데 점심은 어떻게 먹나요?</summary><div class="a">입실 전에 먼저 오셔서 어담화로에서 점심을 드시고, 빙수당에서 웰컴티 한 잔의 여유를 즐기신 뒤 오후 3시에 입실하시면 돼요. 점심은 <b>14:30까지</b> 이용할 수 있어요. 도착이 늦어 입실 전 점심이 어려우면 <b>퇴실하는 날 점심</b>으로 드실 수 있어요.</div></details><details class="qa"><summary><span class="q">Q</span>식사 시간은 어떻게 되나요?</summary><div class="a">중식 <b>11:00~14:30</b>, 석식 <b>17:00~19:00</b>, 조식 <b>09:00~10:30</b>이에요. 15:00~17:00은 브레이크 타임이에요. 시간이 지나면 해당 식사 이용이 어려우니 시간에 맞춰 방문해 주세요.</div></details><details class="qa"><summary><span class="q">Q</span>객실 노천탕은 어떻게 이용하나요?</summary><div class="a">모든 객실에 개별 노천탕이 있어요. 물을 받는 데 <b>2~3시간 정도</b> 걸리기 때문에, 체크인할 때 이용하실 시간을 말씀해 주시면 그 시간에 맞춰 온수가 나오도록 준비해 드려요. 패키지에는 노천탕 <b>1회</b> 이용이 포함돼 있어요.</div></details><details class="qa"><summary><span class="q">Q</span>휘바 핀란드 사우나는 언제 이용할 수 있나요?</summary><div class="a">패키지 고객님은 <b>오후 6시 이후</b>부터 이용할 수 있어요(1회). 현장 상황에 따라 더 이른 시간 이용이 가능한 날도 있어요. 체크인할 때 신청하시면 가능 여부를 바로 안내해 드려요.</div></details><details class="qa"><summary><span class="q">Q</span>패키지 요금 말고 추가로 내는 돈이 있나요?</summary><div class="a">없어요. 계산기에 나온 금액에 <b>객실 1박, 3식, 객실 노천탕 1회, 사우나 1회, 웰컴티</b>까지 모두 포함돼 있어요. 단, 석식 때 주류나 추가 메뉴처럼 현장에서 따로 주문하시는 건 별도로 결제해 주세요.</div></details><details class="qa"><summary><span class="q">Q</span>아이 요금은 어떻게 되나요?</summary><div class="a"><b>36개월 미만</b>은 무료예요. <b>36개월 이상~초등학생</b>은 성인 요금과 별도로 아이 1명당 <b>50,000원</b>이 추가돼요. <b>중학생부터는 성인</b> 요금이에요. 예) 일요일 입실 성인 2명 + 초등학생 1명 = 150,000원 × 2 + 50,000원 = 350,000원</div></details><details class="qa"><summary><span class="q">Q</span>예약 후에 인원이 바뀌면 어떻게 하나요?</summary><div class="a">체크인할 때 최종 인원에 맞춰 정산해 드려요. 인원이 늘면 추가 요금을 현장에서 결제하시고, 줄면 차액을 환불해 드려요. 단, 객실별 최대 인원(일반 객실 6명, 201동 단체룸 8명)은 넘을 수 없어요.</div></details><details class="qa"><summary><span class="q">Q</span>객실마다 요금이 다른가요?</summary><div class="a">스탠다드 객실(101·103·104·106·107동)은 추가 요금이 없어요. 트윈베드룸(102·108동)과 VIP 뷰룸(105동)은 객실당 <b>+50,000원</b>, 201동 단체룸(최대 8명)은 객실당 <b>+100,000원</b>이에요.</div></details><details class="qa"><summary><span class="q">Q</span>토요일이 아닌데 주말 요금이 적용되는 날이 있나요?</summary><div class="a">네. 연말연시 <b>12월 25일(금)·1월 1일(금)</b> 입실, 설 연휴 <b>2월 6일(토)~2월 8일(월)</b> 입실은 토요일(주말) 요금이 적용돼요. 위 요금 계산기에서 날짜를 고르면 자동으로 계산돼요.</div></details><details class="qa"><summary><span class="q">Q</span>화요일·월요일에도 이용할 수 있나요?</summary><div class="a">화요일은 정기휴무라 패키지를 이용할 수 없어요. 월요일 입실은 가능하지만 다음 날(화요일)이 휴무라 <b>조식이 제공되지 않아요</b>. 점심은 입실 전에 드시면 돼요.</div></details><details class="qa"><summary><span class="q">Q</span>예약은 어떻게 하나요?</summary><div class="a">위 요금 계산기에서 날짜와 인원을 고른 뒤 <b>예약 가능 객실 확인·예약하기</b> 버튼을 누르면, 그 날짜로 떠나요 실시간 예약 화면이 열려요. 실제 인원을 그대로 입력하고, 부가서비스에서 계산기가 안내하는 <b>온통영 ○인 패키지</b>(아이가 있으면 아동 상품도)를 선택해 결제하시면 예약이 바로 확정돼요.</div></details></div>
   </div>
 </section>
 
@@ -612,6 +653,8 @@ function buildPlan(){
     const room = ROOMS.find(r => r.id === roomSel.value), t = TYPES[room.type];
     return {rooms:[{label:`${room.id}동`, ad:state.adult, ch:state.child, inf:state.infant, add:t.add, max:t.max}], maxAll:t.max};
   }
+  if (total >= 7 && total <= 8)
+    return {rooms:[{label:'201동 단체룸', ad:state.adult, ch:state.child, inf:state.infant, add:TYPES.group.add, max:8}], maxAll:36, group:true};
   const k = Math.max(1, Math.ceil(total / 6));
   const tot = dist(total, k), ad = dist(state.adult, k);
   const rooms = tot.map((x,i)=>({label:`객실 ${i+1}`, ad:ad[i], ch:0, inf:0, add:0, max:6}));
@@ -640,10 +683,11 @@ function render(){
   let blocked = !!(info && info.closed), over6 = false, sum = 0;
   if (mode==='single' && total > plan.maxAll){ blocked = true; msgs.push(['warn', `이 객실은 최대 ${plan.maxAll}명까지 이용할 수 있어요. 인원을 줄이거나 '여러 객실'을 선택해 주세요.`]); }
   if (mode==='multi' && plan.rooms.some(r=>r.ad<2)){ blocked = true; msgs.push(['warn','객실마다 성인(중학생 이상)이 2명 이상 있어야 해요. 성인 수를 늘리거나 아동 수를 조정해 주세요.']); }
+  if (plan.group) msgs.push(['info',`총 ${total}명은 <b>201동 단체룸(최대 8인) 1개</b>로 계산했어요. 객실 2개로 나누는 것보다 저렴해요. 201동이 마감이면 인원을 나눠 '객실 1개'로 각각 계산해 주세요.`]);
   if (mode==='multi' && plan.rooms.length>1) msgs.push(['info',`총 ${total}명은 객실 ${plan.rooms.length}개로 나눠 입실해요. 객실당 최대 6명, 인원을 고르게 나눠 계산했어요.`]);
   let html = '';
   plan.rooms.forEach(r => {
-    const n = Math.min(Math.max(r.ad,2),6); if (r.ad>6) over6 = true;
+    const n = Math.min(Math.max(r.ad,2),6); if (r.ad>r.max) over6 = true;
     const per = PRICE[wk][n], s1 = per*r.ad + r.ch*CHILD_FEE + r.add; sum += s1;
     const detail = `성인 ${r.ad}명 × ${won(per)}${r.ch?` + 아동 ${r.ch}명`:''}${r.inf?` + 유아 ${r.inf}명(무료)`:''}${r.add?` + 객실 추가 ${won(r.add)}`:''}`;
     html += `<div class="row"><span><b style="opacity:1">${r.label}</b> · ${detail}</span><b>${won(s1)}</b></div>`;
@@ -657,12 +701,24 @@ function render(){
   else {
     const tag = info.weekend ? '토요일·연휴 입실' : '일~금 입실';
     const many = plan.rooms.length > 1;
-    const roomLines = plan.rooms.map(r => `<li>${many?`<b>${r.label}</b>: `:''}${mode==='single'?`<b>${r.label}</b> 선택 · `:''}인원 <b>성인 ${r.ad}명${r.ch?` · 아동 ${r.ch}명`:''}${r.inf?` · 유아 ${r.inf}명`:''}</b> 입력<br>부가서비스 <span class="opt">[${tag}] 온통영 ${r.ad}인 패키지</span> 1개${r.ch?` + <span class="opt">아동 추가</span> ${r.ch}개`:''}</li>`).join('');
+    const roomLines = plan.rooms.map(r => `<li>${many?`<b>${r.label}</b>: `:''}${(mode==='single'||plan.group)?`<b>${r.label}</b> 선택 · `:''}인원 <b>성인 ${r.ad}명${r.ch?` · 아동 ${r.ch}명`:''}${r.inf?` · 유아 ${r.inf}명`:''}</b> 입력<br>부가서비스 <span class="opt">[${tag}] 온통영 ${r.ad}인 패키지</span> 1개${r.ch?` + <span class="opt">공통 패키지 아동 36개월~초등학생까지</span> ${r.ch}개`:''}</li>`).join('');
     g.innerHTML = `<h6>떠나요 실시간예약에서 이렇게 선택하세요</h6><ol>
       <li>${info.label.replace(' 입실','')} 입실 · ${many?`<b>객실 ${plan.rooms.length}개</b> 선택`:'객실 선택'}</li>${roomLines}
       <li>최종 결제 금액이 <b>${won(sum)}</b>인지 확인</li></ol>`;
   }
   msg.innerHTML = msgs.map(([c,x]) => `<div class="msg ${c}">${x}</div>`).join('');
+  const bb = document.getElementById('bookBtn'), bn = document.getElementById('bookNote');
+  if (info && !info.closed){
+    const d = new Date(dateEl.value+'T00:00:00'); d.setDate(d.getDate()+1);
+    const out = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+    bb.href = `https://booking.ddnayo.com/booking-calendar?accommodationId=10644&checkInDate=${dateEl.value}&checkOutDate=${out}`;
+    bb.textContent = `${info.label.replace(' 입실','')} 예약 가능 객실 확인·예약하기`;
+    bn.innerHTML = '버튼을 누르면 선택한 날짜로 떠나요 예약 화면이 열려요. <b>예약완료</b>로 표시된 객실은 그날 예약이 마감된 객실이에요.';
+  } else {
+    bb.href = 'https://booking.ddnayo.com/booking-calendar-status?accommodationId=10644';
+    bb.textContent = '실시간 예약 바로가기';
+    bn.innerHTML = '입실 날짜를 고르면 그 날짜의 예약 가능 객실을 바로 확인할 수 있어요.';
+  }
 }
 document.querySelectorAll('.seg button').forEach(bt => bt.onclick = () => {
   mode = bt.dataset.mode;
