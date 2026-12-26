@@ -261,13 +261,14 @@ footer b{color:#fff}
 .mtime{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 26px}
 .mtime h3{font-size:22px;margin:0 0 16px;color:var(--navy)}
 .mtime h3 small{font-size:15px;color:var(--sub);font-weight:600;margin-left:8px}
-.mt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mt-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .mt-grid div{background:var(--sea);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:4px}
 .mt-grid span{font-weight:800;color:var(--teal);font-size:16px}
 .mt-grid b{font-size:26px;color:var(--navy);letter-spacing:-.5px}
 .mt-grid em{font-style:normal;font-size:15px;color:var(--sub)}
 .mtime p{margin:14px 0 0;font-size:16px;color:var(--sub)}
-@media(max-width:640px){.mt-grid{grid-template-columns:1fr}.mtime h3 small{display:block;margin:4px 0 0}}
+@media(max-width:900px){.mt-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.mt-grid{grid-template-columns:repeat(2,1fr)}.mt-grid b{font-size:21px}.mtime h3 small{display:block;margin:4px 0 0}}
 .faq{margin-top:28px;display:grid;gap:12px}
 .qa{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .qa summary{list-style:none;cursor:pointer;padding:20px 52px 20px 22px;font-size:19px;font-weight:800;color:var(--ink);position:relative;display:flex;gap:12px;align-items:flex-start;line-height:1.45}
@@ -284,6 +285,59 @@ footer b{color:#fff}
 .refund b{font-size:17px}
 .refund div:last-child{background:var(--satbg)}.refund div:last-child b{color:var(--sat)}
 @media(max-width:640px){.refund{grid-template-columns:repeat(2,1fr)}.refund div:last-child{grid-column:span 2}}
+
+/* calc v2 : side by side */
+.calc-grid{grid-template-columns:1.1fr .9fr}
+.calc-below{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;box-shadow:0 8px 28px rgba(15,61,86,.07)}
+.calc-below .msg{margin-bottom:10px;border-radius:12px;padding:12px 14px;font-size:15.5px;font-weight:700;line-height:1.5}
+.calc-below .msg.warn{background:#ffe9e2;color:#8a2d07}
+.calc-below .msg.info{background:var(--sea);color:var(--navy)}
+.calc-below .tel-note{font-size:14.5px;color:var(--sub);margin-top:10px;text-align:center}
+.btn-book{display:flex;width:100%;margin-top:16px;background:#E82054;color:#fff;font-size:21px;font-weight:900;padding:18px;border-radius:14px;box-shadow:0 8px 20px rgba(232,32,84,.28)}
+.btn-book:hover{background:#cf1747;transform:translateY(-1px)}
+.result .mini-book{display:none;font-size:15px;padding:11px;margin-top:14px;box-shadow:none}
+@media(max-width:900px){
+ .calc-grid{grid-template-columns:1.12fr .88fr;gap:10px;margin-top:24px}
+ .result{position:sticky;top:70px;padding:14px 12px;border-radius:16px}
+ .panel{padding:14px 12px;border-radius:16px}
+ .field{margin-bottom:14px}
+ .field label.lb{font-size:15px;margin-bottom:6px}
+ .field .hint,#modeHint{display:none}
+ .seg button{font-size:13px;padding:9px 4px}
+ input[type=date],select{font-size:15px;padding:10px 10px;border-radius:10px}
+ select{background-position:right 8px center;padding-right:24px}
+ .counter{flex-direction:column;align-items:flex-start;gap:6px;padding:10px 0}
+ .counter .who b{font-size:15.5px}.counter .who span{font-size:12px;line-height:1.35}
+ .stepper{gap:8px}.stepper button{width:36px;height:36px;font-size:20px}.stepper output{font-size:20px;min-width:24px}
+ .result .day-tag{font-size:12.5px;padding:5px 9px}
+ .result .rows{margin:10px 0}
+ .result .row{flex-direction:column;gap:2px;padding:8px 0;font-size:13px}
+ .result .row b{font-size:15px}
+ .result .total{flex-direction:column;align-items:flex-start;gap:2px}
+ .result .total span{font-size:13px}
+ .result .total b{font-size:26px}
+ .result .mini-book{display:flex}
+ .calc-below{padding:16px 14px}
+ .btn-book{font-size:19px;padding:16px}
+}
+.calc-below .guide{background:var(--sea);margin-top:0}
+.calc-below .guide .opt{background:#fff}
+/* naver fix */
+@media(max-width:640px){
+ .naver{padding:18px 14px}
+ .naver .bar{display:flex;width:100%;max-width:340px;margin:12px auto 0;font-size:17px}
+ .naver .bar .w{padding:10px 12px;flex:none}
+ .naver .bar .q{flex:1;min-width:0;padding:10px 8px;text-align:left;white-space:nowrap}
+ .naver .bar .g{padding:10px 12px;flex:none;font-size:15px}
+}
+/* video */
+.howto{display:grid;grid-template-columns:340px 1fr;gap:34px;align-items:center;margin-top:30px}
+.howto video{width:100%;aspect-ratio:9/16;border-radius:22px;background:#0b2b3d;box-shadow:0 14px 36px rgba(15,61,86,.22);display:block}
+.howto ol{list-style:none;display:grid;gap:14px;counter-reset:s}
+.howto li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px 64px;position:relative;font-size:17.5px;line-height:1.6;color:#33424d}
+.howto li:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:#E82054;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+.howto li b{display:block;font-size:19px;color:var(--navy);margin-bottom:2px}
+@media(max-width:760px){.howto{grid-template-columns:1fr;gap:20px}.howto video{max-width:340px;margin:0 auto}.howto li{font-size:16px}}
 </style>
 </head>
 <body>
@@ -297,6 +351,7 @@ footer b{color:#fff}
       <a href="#rooms">객실</a>
       <a href="#gallery">갤러리</a>
       <a href="#price">요금</a>
+      <a href="#howto">예약방법</a>
       <a href="#calendar">예약현황</a>
       <a href="#faq">FAQ</a>
       <a class="btn-sm" href="#calc">요금 계산 · 예약</a>
@@ -332,7 +387,7 @@ footer b{color:#fff}
       <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-stay.jpg)"><span class="no">숙박</span></div><div class="tx"><div class="k">드레피인풀빌라</div><div class="v">객실 1박</div><div class="s">25평 풀빌라 객실</div></div></div>
       <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-bath.jpg)"><span class="no">노천탕</span></div><div class="tx"><div class="k">객실 전용</div><div class="v">객실 내 노천탕 1회</div><div class="s">프라이빗 개별 온수풀</div></div></div>
       <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-sauna.jpg)"><span class="no">사우나</span></div><div class="tx"><div class="k">휘바</div><div class="v">핀란드 사우나 1회</div><div class="s">장작으로 데우는 화목 사우나</div></div></div>
-      <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-tea.jpg)"><span class="no">웰컴티</span></div><div class="tx"><div class="k">빙수당</div><div class="v">음료 1잔</div><div class="s">1인 1잔, 원하는 음료</div></div></div>
+      <div class="inc reveal"><div class="ph" style="background-image:url(images/inc-tea.jpg)"><span class="no">웰컴티</span></div><div class="tx"><div class="k">빙수당</div><div class="v">음료 1잔</div><div class="s">1인 1잔 · 이용 11:00~15:30</div></div></div>
     </div>
     <div class="time-bar reveal"><b>이용 시간</b><span>입실 오후 3시 · 퇴실 오전 11시</span></div>
   </div>
@@ -375,6 +430,7 @@ footer b{color:#fff}
         <div><span>중식</span><b>11:00 ~ 14:30</b><em>입실 전 또는 퇴실일 점심</em></div>
         <div><span>석식</span><b>17:00 ~ 19:00</b><em>주류는 현장에서 별도 주문</em></div>
         <div><span>조식</span><b>09:00 ~ 10:30</b><em>다음 날 아침</em></div>
+        <div><span>빙수당 웰컴티</span><b>11:00 ~ 15:30</b><em>점심 후 입실 전에 추천</em></div>
       </div>
       <p>브레이크 타임 15:00 ~ 17:00 · 식사 시간이 지나면 해당 식사가 어려우니 시간에 맞춰 방문해 주세요.</p>
     </div>
@@ -490,19 +546,38 @@ footer b{color:#fff}
         <span class="day-tag" id="rDay">날짜를 선택해 주세요</span>
         <div class="rows" id="rRows"></div>
         <div class="total"><span>총 결제 예정 금액</span><b id="rTotal">-</b></div>
-        <div id="rMsg"></div>
-        <div class="guide" id="rGuide"></div>
-        <div class="acts">
-          <a class="btn btn-primary" id="bookBtn" href="https://booking.ddnayo.com/booking-calendar-status?accommodationId=10644" target="_blank" rel="noopener">실시간 예약 바로가기</a>
-        </div>
-        <p class="tel-note" id="bookNote"></p>
-        <p class="tel-note">위 안내대로 떠나요 실시간 예약에서 바로 예약·결제하시면 예약이 확정돼요.</p>
+        <a class="btn btn-book mini-book" href="#calcBelow">예약 안내 보기 ↓</a>
       </aside>
     </div>
+    <div class="calc-below" id="calcBelow">
+      <div id="rMsg"></div>
+      <div class="guide" id="rGuide"></div>
+      <a class="btn btn-book" id="bookBtn" href="https://booking.ddnayo.com/booking-calendar-status?accommodationId=10644" target="_blank" rel="noopener">지금 바로 예약하기</a>
+      <p class="tel-note" id="bookNote"></p>
+      <p class="tel-note">위 안내대로 떠나요 실시간 예약에서 바로 예약·결제하시면 예약이 확정돼요.</p></div>
   </div>
 </section>
 
 <!-- CALENDAR -->
+<!-- HOWTO VIDEO -->
+<section id="howto">
+  <div class="wrap">
+    <span class="eyebrow">How to book</span>
+    <h2 class="sec">예약 방법, 영상으로 보기</h2>
+    <p class="lead">30초 영상으로 떠나요 실시간 예약에서 패키지를 예약하는 방법을 확인해 보세요.</p>
+    <div class="howto">
+      <video src="video/booking-guide.mp4" poster="video/booking-guide.jpg" controls playsinline preload="metadata"></video>
+      <ol>
+        <li><b>요금 계산기에서 금액 확인</b>입실 날짜, 객실, 인원을 고르면 총 금액과 선택할 패키지 상품이 나와요.</li>
+        <li><b>날짜·객실 선택 후 실제 인원 입력</b>떠나요 예약 화면에서 객실을 선택하고 성인·아동·유아를 실제 인원대로 입력해요.</li>
+        <li><b>부가서비스에서 패키지 선택</b>입실 요일에 맞는 <b style="display:inline;font-size:inherit">온통영 ○인 패키지</b>를 고르고, 아이가 있으면 아동 상품을 아이 수만큼 추가해요.</li>
+        <li><b>결제하면 예약 확정</b>금액이 계산기와 같은지 확인하고 결제하면 끝이에요.</li>
+      </ol>
+    </div>
+    <a class="btn btn-book" href="#calc" style="max-width:420px;margin:28px auto 0">요금 계산하고 예약하기</a>
+  </div>
+</section>
+
 <section class="price" id="calendar">
   <div class="wrap">
     <span class="eyebrow">Live</span>
@@ -525,7 +600,7 @@ footer b{color:#fff}
     <span class="eyebrow">FAQ</span>
     <h2 class="sec">자주 묻는 질문</h2>
     <p class="lead">예약 전에 많이 물어보시는 내용을 모았어요. 질문을 누르면 답변이 열려요.</p>
-    <div class="faq"><details class="qa" open><summary><span class="q">Q</span>입실이 오후 3시인데 점심은 어떻게 먹나요?</summary><div class="a">입실 전에 먼저 오셔서 어담화로에서 점심을 드시고, 빙수당에서 웰컴티 한 잔의 여유를 즐기신 뒤 오후 3시에 입실하시면 돼요. 점심은 <b>14:30까지</b> 이용할 수 있어요. 도착이 늦어 입실 전 점심이 어려우면 <b>퇴실하는 날 점심</b>으로 드실 수 있어요.</div></details><details class="qa"><summary><span class="q">Q</span>식사 시간은 어떻게 되나요?</summary><div class="a">중식 <b>11:00~14:30</b>, 석식 <b>17:00~19:00</b>, 조식 <b>09:00~10:30</b>이에요. 15:00~17:00은 브레이크 타임이에요. 시간이 지나면 해당 식사 이용이 어려우니 시간에 맞춰 방문해 주세요.</div></details><details class="qa"><summary><span class="q">Q</span>객실 노천탕은 어떻게 이용하나요?</summary><div class="a">모든 객실에 개별 노천탕이 있어요. 물을 받는 데 <b>2~3시간 정도</b> 걸리기 때문에, 체크인할 때 이용하실 시간을 말씀해 주시면 그 시간에 맞춰 온수가 나오도록 준비해 드려요. 패키지에는 노천탕 <b>1회</b> 이용이 포함돼 있어요.</div></details><details class="qa"><summary><span class="q">Q</span>휘바 핀란드 사우나는 언제 이용할 수 있나요?</summary><div class="a">패키지 고객님은 <b>오후 6시 이후</b>부터 이용할 수 있어요(1회). 현장 상황에 따라 더 이른 시간 이용이 가능한 날도 있어요. 체크인할 때 신청하시면 가능 여부를 바로 안내해 드려요.</div></details><details class="qa"><summary><span class="q">Q</span>패키지 요금 말고 추가로 내는 돈이 있나요?</summary><div class="a">없어요. 계산기에 나온 금액에 <b>객실 1박, 3식, 객실 노천탕 1회, 사우나 1회, 웰컴티</b>까지 모두 포함돼 있어요. 단, 석식 때 주류나 추가 메뉴처럼 현장에서 따로 주문하시는 건 별도로 결제해 주세요.</div></details><details class="qa"><summary><span class="q">Q</span>아이 요금은 어떻게 되나요?</summary><div class="a"><b>36개월 미만</b>은 무료예요. <b>36개월 이상~초등학생</b>은 성인 요금과 별도로 아이 1명당 <b>50,000원</b>이 추가돼요. <b>중학생부터는 성인</b> 요금이에요. 예) 일요일 입실 성인 2명 + 초등학생 1명 = 150,000원 × 2 + 50,000원 = 350,000원</div></details><details class="qa"><summary><span class="q">Q</span>예약 후에 인원이 바뀌면 어떻게 하나요?</summary><div class="a">체크인할 때 최종 인원에 맞춰 정산해 드려요. 인원이 늘면 추가 요금을 현장에서 결제하시고, 줄면 차액을 환불해 드려요. 단, 객실별 최대 인원(일반 객실 6명, 201동 단체룸 8명)은 넘을 수 없어요.</div></details><details class="qa"><summary><span class="q">Q</span>객실마다 요금이 다른가요?</summary><div class="a">스탠다드 객실(101·103·104·106·107동)은 추가 요금이 없어요. 트윈베드룸(102·108동)과 VIP 뷰룸(105동)은 객실당 <b>+50,000원</b>, 201동 단체룸(최대 8명)은 객실당 <b>+100,000원</b>이에요.</div></details><details class="qa"><summary><span class="q">Q</span>토요일이 아닌데 주말 요금이 적용되는 날이 있나요?</summary><div class="a">네. 연말연시 <b>12월 25일(금)·1월 1일(금)</b> 입실, 설 연휴 <b>2월 6일(토)~2월 8일(월)</b> 입실은 토요일(주말) 요금이 적용돼요. 위 요금 계산기에서 날짜를 고르면 자동으로 계산돼요.</div></details><details class="qa"><summary><span class="q">Q</span>화요일·월요일에도 이용할 수 있나요?</summary><div class="a">화요일은 정기휴무라 패키지를 이용할 수 없어요. 월요일 입실은 가능하지만 다음 날(화요일)이 휴무라 <b>조식이 제공되지 않아요</b>. 점심은 입실 전에 드시면 돼요.</div></details><details class="qa"><summary><span class="q">Q</span>예약은 어떻게 하나요?</summary><div class="a">위 요금 계산기에서 날짜와 인원을 고른 뒤 <b>예약 가능 객실 확인·예약하기</b> 버튼을 누르면, 그 날짜로 떠나요 실시간 예약 화면이 열려요. 실제 인원을 그대로 입력하고, 부가서비스에서 계산기가 안내하는 <b>온통영 ○인 패키지</b>(아이가 있으면 아동 상품도)를 선택해 결제하시면 예약이 바로 확정돼요.</div></details><details class="qa"><summary><span class="q">Q</span>예약을 취소하면 환불은 어떻게 되나요?</summary><div class="a">취소 수수료는 <b>입실일 기준</b>으로, 결제하신 <b>총금액(객실 + 패키지)</b>에서 아래 비율만큼 환불돼요.<div class="refund"><div><span>10일 전까지</span><b>100%</b></div><div><span>9일 전</span><b>90%</b></div><div><span>8일 전</span><b>80%</b></div><div><span>7일 전</span><b>70%</b></div><div><span>6일 전</span><b>60%</b></div><div><span>5일 전</span><b>50%</b></div><div><span>4일 전</span><b>40%</b></div><div><span>3일 전</span><b>30%</b></div><div><span>2일 전</span><b>20%</b></div><div><span>1일 전</span><b>10%</b></div><div><span>이용일 당일</span><b>환불 불가</b></div></div>예) 입실 5일 전에 취소하면 총금액의 50%가 환불돼요. 취소는 떠나요 예약 화면의 <b>예약확인/취소</b> 메뉴에서 직접 하실 수 있어요.</div></details></div>
+    <div class="faq"><details class="qa" open><summary><span class="q">Q</span>입실이 오후 3시인데 점심은 어떻게 먹나요?</summary><div class="a">입실 전에 먼저 오셔서 어담화로에서 점심을 드시고, 빙수당에서 웰컴티 한 잔의 여유(빙수당 11:00~15:30)를 즐기신 뒤 오후 3시에 입실하시면 돼요. 점심은 <b>14:30까지</b> 이용할 수 있어요. 도착이 늦어 입실 전 점심이 어려우면 <b>퇴실하는 날 점심</b>으로 드실 수 있어요.</div></details><details class="qa"><summary><span class="q">Q</span>식사 시간은 어떻게 되나요?</summary><div class="a">중식 <b>11:00~14:30</b>, 석식 <b>17:00~19:00</b>, 조식 <b>09:00~10:30</b>이에요. 빙수당 웰컴티는 <b>11:00~15:30</b>에 이용할 수 있어요. 15:00~17:00은 브레이크 타임이에요. 시간이 지나면 해당 식사 이용이 어려우니 시간에 맞춰 방문해 주세요.</div></details><details class="qa"><summary><span class="q">Q</span>객실 노천탕은 어떻게 이용하나요?</summary><div class="a">모든 객실에 개별 노천탕이 있어요. 물을 받는 데 <b>2~3시간 정도</b> 걸리기 때문에, 체크인할 때 이용하실 시간을 말씀해 주시면 그 시간에 맞춰 온수가 나오도록 준비해 드려요. 패키지에는 노천탕 <b>1회</b> 이용이 포함돼 있어요.</div></details><details class="qa"><summary><span class="q">Q</span>휘바 핀란드 사우나는 언제 이용할 수 있나요?</summary><div class="a">패키지 고객님은 <b>오후 6시 이후</b>부터 이용할 수 있어요(1회). 현장 상황에 따라 더 이른 시간 이용이 가능한 날도 있어요. 체크인할 때 신청하시면 가능 여부를 바로 안내해 드려요.</div></details><details class="qa"><summary><span class="q">Q</span>패키지 요금 말고 추가로 내는 돈이 있나요?</summary><div class="a">없어요. 계산기에 나온 금액에 <b>객실 1박, 3식, 객실 노천탕 1회, 사우나 1회, 웰컴티</b>까지 모두 포함돼 있어요. 단, 석식 때 주류나 추가 메뉴처럼 현장에서 따로 주문하시는 건 별도로 결제해 주세요.</div></details><details class="qa"><summary><span class="q">Q</span>아이 요금은 어떻게 되나요?</summary><div class="a"><b>36개월 미만</b>은 무료예요. <b>36개월 이상~초등학생</b>은 성인 요금과 별도로 아이 1명당 <b>50,000원</b>이 추가돼요. <b>중학생부터는 성인</b> 요금이에요. 예) 일요일 입실 성인 2명 + 초등학생 1명 = 150,000원 × 2 + 50,000원 = 350,000원</div></details><details class="qa"><summary><span class="q">Q</span>예약 후에 인원이 바뀌면 어떻게 하나요?</summary><div class="a">체크인할 때 최종 인원에 맞춰 정산해 드려요. 인원이 늘면 추가 요금을 현장에서 결제하시고, 줄면 차액을 환불해 드려요. 단, 객실별 최대 인원(일반 객실 6명, 201동 단체룸 8명)은 넘을 수 없어요.</div></details><details class="qa"><summary><span class="q">Q</span>객실마다 요금이 다른가요?</summary><div class="a">스탠다드 객실(101·103·104·106·107동)은 추가 요금이 없어요. 트윈베드룸(102·108동)과 VIP 뷰룸(105동)은 객실당 <b>+50,000원</b>, 201동 단체룸(최대 8명)은 객실당 <b>+100,000원</b>이에요.</div></details><details class="qa"><summary><span class="q">Q</span>토요일이 아닌데 주말 요금이 적용되는 날이 있나요?</summary><div class="a">네. 연말연시 <b>12월 25일(금)·1월 1일(금)</b> 입실, 설 연휴 <b>2월 6일(토)~2월 8일(월)</b> 입실은 토요일(주말) 요금이 적용돼요. 위 요금 계산기에서 날짜를 고르면 자동으로 계산돼요.</div></details><details class="qa"><summary><span class="q">Q</span>화요일·월요일에도 이용할 수 있나요?</summary><div class="a">화요일은 정기휴무라 패키지를 이용할 수 없어요. 월요일 입실은 가능하지만 다음 날(화요일)이 휴무라 <b>조식이 제공되지 않아요</b>. 점심은 입실 전에 드시면 돼요.</div></details><details class="qa"><summary><span class="q">Q</span>예약은 어떻게 하나요?</summary><div class="a">위 요금 계산기에서 날짜와 인원을 고른 뒤 <b>지금 바로 예약하기</b> 버튼을 누르면, 그 날짜로 떠나요 실시간 예약 화면이 열려요. 실제 인원을 그대로 입력하고, 부가서비스에서 계산기가 안내하는 <b>온통영 ○인 패키지</b>(아이가 있으면 아동 상품도)를 선택해 결제하시면 예약이 바로 확정돼요.</div></details><details class="qa"><summary><span class="q">Q</span>예약을 취소하면 환불은 어떻게 되나요?</summary><div class="a">취소 수수료는 <b>입실일 기준</b>으로, 결제하신 <b>총금액(객실 + 패키지)</b>에서 아래 비율만큼 환불돼요.<div class="refund"><div><span>10일 전까지</span><b>100%</b></div><div><span>9일 전</span><b>90%</b></div><div><span>8일 전</span><b>80%</b></div><div><span>7일 전</span><b>70%</b></div><div><span>6일 전</span><b>60%</b></div><div><span>5일 전</span><b>50%</b></div><div><span>4일 전</span><b>40%</b></div><div><span>3일 전</span><b>30%</b></div><div><span>2일 전</span><b>20%</b></div><div><span>1일 전</span><b>10%</b></div><div><span>이용일 당일</span><b>환불 불가</b></div></div>예) 입실 5일 전에 취소하면 총금액의 50%가 환불돼요. 취소는 떠나요 예약 화면의 <b>예약확인/취소</b> 메뉴에서 직접 하실 수 있어요.</div></details></div>
   </div>
 </section>
 
@@ -719,11 +794,11 @@ function render(){
     const d = new Date(dateEl.value+'T00:00:00'); d.setDate(d.getDate()+1);
     const out = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
     bb.href = `https://booking.ddnayo.com/booking-calendar?accommodationId=10644&checkInDate=${dateEl.value}&checkOutDate=${out}`;
-    bb.textContent = `${info.label.replace(' 입실','')} 예약 가능 객실 확인·예약하기`;
-    bn.innerHTML = '버튼을 누르면 선택한 날짜로 떠나요 예약 화면이 열려요. <b>예약완료</b>로 표시된 객실은 그날 예약이 마감된 객실이에요.';
+    bb.textContent = '지금 바로 예약하기';
+    bn.innerHTML = `버튼을 누르면 <b>${info.label.replace(' 입실','')} 입실</b>로 떠나요 예약 화면이 열려요.` + ' <b>예약완료</b>로 표시된 객실은 그날 예약이 마감된 객실이에요.';
   } else {
     bb.href = 'https://booking.ddnayo.com/booking-calendar-status?accommodationId=10644';
-    bb.textContent = '실시간 예약 바로가기';
+    bb.textContent = '지금 바로 예약하기';
     bn.innerHTML = '입실 날짜를 고르면 그 날짜의 예약 가능 객실을 바로 확인할 수 있어요.';
   }
 }
